@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hey, I'm Allison (⸝⸝>؂•̀⸝⸝)✧
@@ -43,8 +42,30 @@
 
 ---
 
+<style>
+/* --- 顶部名字渐变 + 缓慢显现动画 --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 应用到 h1 */
+#name {
+  font-size: 42px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInUp 2s ease-out;
+  font-weight: bold;
+}
+</style>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=manman79999-bot&show_icons=true&theme=radical&hide_border=true" />
 </p>
-
----
