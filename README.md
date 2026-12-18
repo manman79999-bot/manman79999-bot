@@ -6,7 +6,7 @@
 </div>
 
 ### About Me
-<img src="./octocat.png" align="right" width="220" alt="Octocat">
+<img src="./octocat-1797604963306.png" align="right" width="220" alt="Octocat">
 
 H.Dip Student @ Maynooth University | Cross-border E-commerce → Software Engineering | Java · React · SQL | Building EcoBites · Shipping & Learning AIP | lanning to pursue an MSc.
 
