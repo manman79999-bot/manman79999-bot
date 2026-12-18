@@ -38,7 +38,7 @@
 ---
 
 ### 📫 Contact
-*   **Email**: [your.email@mumail.ie]
+*   **Email**: [guliman79999@gmail.com]
 *   **GitHub**: [manman79999-bot](https://github.com/manman79999-bot)
 
 ---
