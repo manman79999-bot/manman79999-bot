@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**manman79999-bot/manman79999-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hey, I'm Allison (⸝⸝>؂•̀⸝⸝)✧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### About Me
+*   🎓 **H.Dip Student @ Maynooth University** (Cross-border E-commerce ➔ Software Engineering)
+*   💻 Core Stack: **Java · React · SQL**
+*   🚀 Current focus: Building **EcoBites** and shipping real-world applications while learning CS fundamentals.
+
+---
+
+### 💻 Tech Stack
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 🌱 Currently Working On
+*   Strengthening my software engineering fundamentals and data structures.
+*   Building personal full-stack projects (**EcoBites**).
+*   Exploring AI application development and modern web frameworks.
+
+---
+
+### 📌 Pinned / Featured Project (Coming Soon)
+> 🚧 **Building something cool...**
+> *Description: A mini-project or game is under development. Stay tuned!*
+
+---
+
+### 📫 Contact
+*   **Email**: [your.email@mumail.ie]
+*   **GitHub**: [manman79999-bot](https://github.com/manman79999-bot)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=manman79999-bot&show_icons=true&theme=radical&hide_border=true" />
+</p>
+
+---
