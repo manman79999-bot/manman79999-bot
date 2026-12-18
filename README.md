@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1500&color=A78BFA&width=650&height=50&lines=Java+%7C+React+%7C+SQL+%7C+AI" />
 
 ---
-<img align="right" src="./octocat.png" width="42%" alt="Allison's Octocat">
+<img align="right" src="./octocat-1797604963306.png" width="42%" alt="Allison's Octocat">
 
 ## Hey, I'm Allison ㋡
 
