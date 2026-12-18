@@ -38,3 +38,4 @@ Currently working on strengthening my software engineering fundamentals, buildin
 
 - **Email:** [guliman79999@gmail.com](mailto:guliman79999@gmail.com)
 - **GitHub:** [manman79999-bot](https://github.com/manman79999-bot)
+- **LinkedIn:** [Allison Gu](https://www.linkedin.com/in/allison-gu-3647bb434/)
