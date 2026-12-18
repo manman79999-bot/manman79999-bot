@@ -1,29 +1,26 @@
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1500&color=8957E5&width=650&height=70&lines=Hey%2C+I'm+Allison+%E2%9C%A7" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1500&color=A78BFA&width=650&height=50&lines=Java+%7C+React+%7C+SQL+%7C+AI" />
+
+---
+<img align="right" src="./octocat.png" width="42%" alt="Allison's Octocat">
+
+## Hey, I'm Allison ㋡
+
+I'm a **Higher Diploma student at Maynooth University**, transitioning from cross-border e-commerce to software engineering.
+
+I'm currently developing applications with **Java, React, and SQL**, and exploring AI application development.
+
+I plan to pursue an MSc.
+
+<img src="./quote.svg" width="390" alt="The goal is to claim the leverage from the use of agents but without any compromise on the quality of the software.">
+
+<br clear="both">
+
+---
 
 <div align="center">
 
-# Hey, I'm Allison (⸝⸝>؂•̀⸝⸝)✧
-
-</div>
-
-### About Me
-<img src="./octocat-1797604963306.png" align="right" width="220" alt="Octocat">
-
-H.Dip Student @ Maynooth University | Cross-border E-commerce → Software Engineering | Java · React · SQL | Building EcoBites · Shipping & Learning AIP | lanning to pursue an MSc.
-
----
-
-### 💻 Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-</p>
-
----
 
 ### 🌱 Currently Working On
 
