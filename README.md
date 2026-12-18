@@ -13,7 +13,7 @@ I'm currently developing applications with **Java, React, and SQL**, and explori
 
 I plan to pursue an MSc.
 
-<img src="./quote.svg" width="390" alt="The goal is to claim the leverage from the use of agents but without any compromise on the quality of the software.">
+<img src="./check.png" width="390" alt="The goal is to claim the leverage from the use of agents but without any compromise on the quality of the software.">
 
 <br clear="both">
 
